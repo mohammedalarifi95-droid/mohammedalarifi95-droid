@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mohammed Alarifi 👋
+# Hi, I'm Mohammed Alarifi 
 
 ### Full-Stack Developer & UI/UX Designer
 *Architecting scalable web and mobile applications where engineering rigor meets intuitive design.*
@@ -13,15 +13,15 @@
 
 ---
 
-### 🧠 About Me
-- 💻 **Full-Stack Web & Mobile Developer** focused on clean architecture, performance, and thoughtful UI/UX.
-- 🎯 Currently building modern web applications with **Next.js, TypeScript, and Tailwind CSS**, and cross-platform apps with **Flutter**.
-- 🚀 Open to freelance projects, collaborations, and software engineering opportunities.
-- 🌐 Explore my work: **[mohammed-alarifi-portfolio.vercel.app](https://mohammed-alarifi-portfolio.vercel.app)**
+###  About Me
+-  **Full-Stack Web & Mobile Developer** focused on clean architecture, performance, and thoughtful UI/UX.
+-  Currently building modern web applications with **Next.js, TypeScript, and Tailwind CSS**, and cross-platform apps with **Flutter**.
+-  Open to freelance projects, collaborations, and software engineering opportunities.
+-  Explore my work: **[mohammed-alarifi-portfolio.vercel.app](https://mohammed-alarifi-portfolio.vercel.app)**
 
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,flutter,dart,nodejs,postgres,figma,git,github,vercel" alt="Tech Stack" />
@@ -34,7 +34,7 @@
 
 ---
 
-### 📊 GitHub Activity
+###  GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedalarifi95-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
